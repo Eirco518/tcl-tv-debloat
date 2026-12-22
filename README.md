@@ -81,3 +81,7 @@ adb connect <TV_IP>:5555
 ## License
 
 MIT
+
+---
+
+作者 / Author: [Eirco518](https://github.com/Eirco518) · X: [@EircosaiboAI](https://x.com/EircosaiboAI)
